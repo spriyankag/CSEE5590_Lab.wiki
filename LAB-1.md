@@ -60,18 +60,28 @@ Created "Customer" and created a constructor with name, number of rooms required
 Also used a private member(encapsulation) in this class
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-1.PNG)
 
-Written a logic to find departure date based on arrival date and number of days the person is staying.
+Created instance variable for the required classes
+
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-10.PNG)
+
+Written a logic to find departure date based on arrival date and number of days the person is staying.
+![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-2.PNG)
 
 Created "Room selection" class as the parent class.
 Written a logic for Price of ordinary room with tax. Price varies depends on number of people and number of rooms he selected.
-![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-2.PNG)
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-3.PNG)
 
+Created a child class "deluxe room" and inherited variables from parent class using super() method.
+Also used "polymorphism" for get_bed_price() method.
+This class takes fixed price and tax from parent class and adds the price of deluxe room in this class
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-4.PNG)
 
+Created a child class "Luxury room" and inherited variables from parent class using super() method.
+Also used "polymorphism" for get_bed_price() method.
+This class takes fixed price and tax from parent class and adds the price of luxury room in this class
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-5.PNG)
+
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-6.PNG)
 
@@ -81,8 +91,15 @@ Written a logic for Price of ordinary room with tax. Price varies depends on num
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-9.PNG)
 
+Program-5 Output
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20Output.PNG)
+
+Program-6
+
+Created a variable vector and passed random integer variables of size 15 and range from 0 to 20.
+Used "bincount()" function "argsmax()" to find the most frequent element in the list
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-6%20Code%20Snippet.PNG)
 
+Program-6 Output
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-6%20Output.PNG)
