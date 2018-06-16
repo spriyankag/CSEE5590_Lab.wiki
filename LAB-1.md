@@ -11,38 +11,60 @@ If the flag = -1, It does not met all or certain specifications
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-1%20Code%20Snippet.PNG)
 
-Program-1 Output
+Program-1 Output for correct password
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-1%20Output-1.PNG)
+
+Program-1 output for incorrect password
+
+![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-1%20Output-2.PNG)
 
 Program-2
 
 After user enters the sentence, we split the sentence using "split" function. Calculated the length of the list and divided it by 2. If the remainder is equal to zero, sentence has 2 middle words else it has 1 middle word
-![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-1%20Output-2.PNG)
 
-To find the longest word in the sentence, we used sort function and sorted it in ascending order. Longest word will be the last word in the list
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-2%20CodeSnippet%20-1.PNG)
 
-To reverse the sentence, user ": : -1" function to reverse the words in a list and joined all the words using join function.
+To find the longest word in the sentence, we used sort function and sorted it in ascending order. Longest word will be the last word in the list
+
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-2%20CodeSnippet%20-2.PNG)
 
-Program-2 Output
+To reverse the sentence, user ": : -1" function to reverse the words in a list and joined all the words using join function.
+
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-2%20CodeSnippet%20-3.PNG)
 
+Program-2 Output
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-2%20Output.PNG)
 
+Program-3
+
+Created a list with random numbers. Created an empty tuple and an empty list. Used 3 for loops to add the adjacent digits.
+Appended the digits into a tuple If the sum of the digits are zero
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-3%20Code%20Snippet.PNG)
+
+Program-3 Output
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-3%20Output.PNG)
 
+Created 2 lists, one for python and the other for web students. Used "&" to find the common students in both the classes.
+Used "^" operator to find the students that are not in common in both the classes
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-4%20Code%20Snippet.PNG)
+
+Program-4 Output
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-4%20Output.PNG)
 
+Program-5
+
+Created "Customer" and created a constructor with name, number of rooms required, number of people, date of arrival, number of days he stays as variables.
+Also used a private member(encapsulation) in this class
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-1.PNG)
 
+Written a logic to find departure date based on arrival date and number of days the person is staying.
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-10.PNG)
 
+Created "Room selection" class as the parent class.
+Written a logic for Price of ordinary room with tax. Price varies depends on number of people and number of rooms he selected.
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-2.PNG)
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-3.PNG)
