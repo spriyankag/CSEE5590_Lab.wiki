@@ -1,3 +1,7 @@
+
+_**Program-1**_
+
+_**Code Snippet**_
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-1%20Code%20Snippet.PNG)
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-1%20Output-1.PNG)
