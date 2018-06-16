@@ -20,10 +20,13 @@ Program-2
 After user enters the sentence, we split the sentence using "split" function. Calculated the length of the list and divided it by 2. If the remainder is equal to zero, sentence has 2 middle words else it has 1 middle word
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-1%20Output-2.PNG)
 
+To find the longest word in the sentence, we used sort function and sorted it in ascending order. Longest word will be the last word in the list
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-2%20CodeSnippet%20-1.PNG)
 
+To reverse the sentence, user ": : -1" function to reverse the words in a list and joined all the words using join function.
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-2%20CodeSnippet%20-2.PNG)
 
+Program-2 Output
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-2%20CodeSnippet%20-3.PNG)
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-2%20Output.PNG)
