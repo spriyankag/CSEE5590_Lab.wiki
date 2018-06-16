@@ -1,3 +1,5 @@
+_**partner's wiki link :**_
+https://github.com/khemasree/CSEE5590_Lab/wiki/Lab1
 
 _**Program-1**_
 
