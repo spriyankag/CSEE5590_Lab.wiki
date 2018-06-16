@@ -2,6 +2,13 @@
 _**Program-1**_
 
 _**Code Snippet**_
+
+In this program, user has to enter the input for the password that needs to validated.
+Used while loop to check all the if conditions. Using if and  else conditions, checked whether the password length is between 6 and 16, whether the password has atleast one lowercase, uppercase,special characters and digits between 0 and 9.
+Loop breaks if the condition is false. If the conditions are false, the flag has been set to -1. If the condition is true, the flag has been set to 0.
+If the flag = 0, Password has met all the specifications.
+If the flag = -1, It does not met all or certain specifications
+
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-1%20Code%20Snippet.PNG)
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-1%20Output-1.PNG)
