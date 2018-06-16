@@ -11,6 +11,8 @@ If the flag = -1, It does not met all or certain specifications
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-1%20Code%20Snippet.PNG)
 
+Program-1 Output
+
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-1%20Output-1.PNG)
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-1%20Output-2.PNG)
