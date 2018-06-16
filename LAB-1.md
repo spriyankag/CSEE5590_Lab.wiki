@@ -72,18 +72,26 @@ Written a logic for Price of ordinary room with tax. Price varies depends on num
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-3.PNG)
 
+
 Created a child class "deluxe room" and inherited variables from parent class using super() method.
-Also used "polymorphism" for get_bed_price() method.
 This class takes fixed price and tax from parent class and adds the price of deluxe room in this class
+
+
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-4.PNG)
 
-Created a child class "Luxury room" and inherited variables from parent class using super() method.
+
 Also used "polymorphism" for get_bed_price() method.
-This class takes fixed price and tax from parent class and adds the price of luxury room in this class
+
+
+
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-5.PNG)
 
+Created a child class "Luxury room" and inherited variables from parent class using super() method.
+This class takes fixed price and tax from parent class and adds the price of luxury room in this class
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-6.PNG)
+
+Also used "polymorphism" for get_bed_price() method.
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-7.PNG)
 
