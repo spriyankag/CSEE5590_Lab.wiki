@@ -15,6 +15,9 @@ Program-1 Output
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-1%20Output-1.PNG)
 
+Program-2
+
+After user enters the sentence, we split the sentence using "split" function. Calculated the length of the list and divided it by 2. If the remainder is equal to zero, sentence has 2 middle words else it has 1 middle word
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-1%20Output-2.PNG)
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-2%20CodeSnippet%20-1.PNG)
