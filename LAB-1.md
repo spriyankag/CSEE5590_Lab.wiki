@@ -68,35 +68,36 @@ Written a logic to find departure date based on arrival date and number of days 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-2.PNG)
 
 Created "Room selection" class as the parent class.
-Written a logic for Price of ordinary room with tax. Price varies depends on number of people and number of rooms he selected.
+Written a logic for Price of ordinary room with tax. 
 
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-3.PNG)
+
+
+Price varies depends on number of people and number of rooms he selected.
+![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-4.PNG)
 
 
 Created a child class "deluxe room" and inherited variables from parent class using super() method.
 This class takes fixed price and tax from parent class and adds the price of deluxe room in this class
 
 
-![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-4.PNG)
 
+![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-5.PNG)
 
 Also used "polymorphism" for get_bed_price() method.
 
-
-
-![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-5.PNG)
+![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-6.PNG)
 
 Created a child class "Luxury room" and inherited variables from parent class using super() method.
 This class takes fixed price and tax from parent class and adds the price of luxury room in this class
 
-![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-6.PNG)
+![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-7.PNG)
 
 Also used "polymorphism" for get_bed_price() method.
 
-![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-7.PNG)
-
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-8.PNG)
 
+Created "booking information" class and used multiple inheritance in this class by inheriting variables and methods from all the above class.
 ![](https://github.com/spriyankag/CSEE5590_Lab/blob/master/LAB-1/Documentation/Program-5%20CodeSnippet%20-9.PNG)
 
 Program-5 Output
